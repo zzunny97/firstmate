@@ -1,0 +1,7 @@
+FM_TEST_BEGIN 2026-12-02T08:11:32Z tests/fm-agy-signals-live-e2e.test.sh family=live-harness-optin expected_gate_skip=live-capability
+not ok - fm_busy_agy_tail_busy never matched the real agy turn in flight
+FM_TEST_END 2026-12-02T08:17:06Z tests/fm-agy-signals-live-e2e.test.sh exit=1 duration_ms=333971 gate_skip=false
+FM_TEST_SUMMARY total=1 failed=1 skipped_gate=0 duration_ms=334075
+FM_TEST_SUMMARY_FAMILY family=live-harness-optin count=1 duration_ms=333971 failed=1
+FM_TEST_SLOWEST rank=1 script=tests/fm-agy-signals-live-e2e.test.sh duration_ms=333971
+exit=1

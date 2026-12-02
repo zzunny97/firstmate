@@ -1,0 +1,107 @@
+I1202 17:17:11.880954      66 server.go:2949] Starting language server process with pid 9345
+I1202 17:17:11.881335      66 workflow_python.go:21] run_workflow Python: interpreter "", embedded true
+I1202 17:17:11.882583      66 server.go:3008] Language server version: 1.5.22
+I1202 17:17:11.882609      66 server.go:1377] Language server will attempt to listen on host localhost
+I1202 17:17:11.884382      66 server.go:1392] Language server listening on random port at 58815 for HTTPS (gRPC)
+I1202 17:17:11.885734      66 server.go:1400] Language server listening on random port at 58816 for HTTP
+W1202 17:17:11.887632      43 cache.go:269] Cache(userInfo): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+I1202 17:17:11.887761      28 model_configs.go:234] Auth mode is unspecified, skipping fetchAvailableModels and returning empty response
+W1202 17:17:11.888122      29 cache.go:269] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1202 17:17:11.888192      29 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+E1202 17:17:11.888639      77 errorreport.go:282] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+I1202 17:17:11.890126      33 store_client.go:714] summary store: starting background reconciliation (trigger=startup)
+I1202 17:17:11.892375      33 store_client.go:764] summary store: reconciliation complete, synced 19 records
+W1202 17:17:11.894929     130 cache.go:269] Cache(peopleInfo): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1202 17:17:11.894996     130 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+W1202 17:17:11.924679      66 defaults.go:713] failed to get cs path: cs path /usr/bin/cs invalid
+I1202 17:17:11.924768      66 manager.go:162] Creating trajectory store manager with proto store and SQLite store
+I1202 17:17:11.926486     179 manager.go:98] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] is enabled
+I1202 17:17:11.926938     179 manager.go:107] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1202 17:17:11.926960     179 manager.go:98] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] is enabled
+I1202 17:17:11.927089     179 manager.go:107] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1202 17:17:11.927105     179 manager.go:98] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] is enabled
+I1202 17:17:11.927377     179 manager.go:107] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1202 17:17:11.927402     179 manager.go:95] Migration [MIGRATION_ID_LIN_BUILTIN_TO_MARKETPLACE] is disabled, skipping entirely
+I1202 17:17:11.927415     179 manager.go:95] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] is disabled, skipping entirely
+I1202 17:17:11.927443     179 manager.go:95] Migration [MIGRATION_ID_GDRIVE_BUILTIN_PLUGIN] is disabled, skipping entirely
+I1202 17:17:11.927453     179 manager.go:98] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] is enabled
+I1202 17:17:11.927666     179 manager.go:107] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1202 17:17:11.927699     179 manager.go:95] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] is disabled, skipping entirely
+I1202 17:17:12.033669      66 server.go:4478] initialized server successfully in 152.497042ms
+I1202 17:17:12.047144      57 server.go:5471] Auth succeeded, refreshing features and managers
+W1202 17:17:12.047699      62 cache.go:269] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1202 17:17:12.047812      62 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+W1202 17:17:12.060890      60 rpcs_plugin_auth.go:110] Not reloading plugin MCP servers: cannot get the signed-in user: error getting token source: You are not logged into Antigravity.
+I1202 17:17:12.063719       1 auto_updater.go:319] Last check was less than 15 minutes ago, skipping update (fast path)
+I1202 17:17:12.064181       1 common.go:196] Launching CLI mode
+E1202 17:17:12.065499      57 errorreport.go:282] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+E1202 17:17:12.064214       1 launchsteps.go:122] Failed to resolve GeminiDir ".gemini": .gemini must be an absolute path: path is not absolute, falling back to default
+I1202 17:17:12.065604       1 common.go:217] CLI app data directory: /tmp/fm-agy-orca-lab.Lny3kX/zsh-proof/agyhome/.gemini/antigravity-cli
+I1202 17:17:12.065650      57 server.go:5494] State refresh took 18ms
+I1202 17:17:12.065682      57 server.go:5510] [RemoteControl] Subscription callback triggered.
+I1202 17:17:12.065724       1 server.go:315] Creating CLI server backend: product=antigravity workspaceDirs=[/tmp/fm-agy-orca-lab.Lny3kX/zsh-proof/orca-worktrees/fm-agy-orca-live-zsh-proof-6754] appDataDir=/tmp/fm-agy-orca-lab.Lny3kX/zsh-proof/agyhome/.gemini/antigravity-cli languageServer=true codeAssist=true
+I1202 17:17:12.065790       1 auth_provider.go:1146] [AuthProvider] SetEnableBusinessLogin called with enable: true
+I1202 17:17:12.066001      57 server.go:5513] [RemoteControl] RemoteControlEnabled value: false
+I1202 17:17:12.066013      57 server.go:6952] [RemoteControl] Session toggle is off, staying disconnected
+I1202 17:17:12.066023      57 server.go:6553] [RemoteControl] Resolved proxyServerURL: ""
+I1202 17:17:12.066103      57 profiler.go:231] Continuous pprof profiling is disabled.
+I1202 17:17:12.066124     363 manager.go:98] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] is enabled
+I1202 17:17:12.066241     363 manager.go:107] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1202 17:17:12.066253     363 manager.go:98] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] is enabled
+I1202 17:17:12.066349     363 manager.go:107] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1202 17:17:12.066380     363 manager.go:98] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] is enabled
+I1202 17:17:12.066479     363 manager.go:107] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1202 17:17:12.066492     363 manager.go:95] Migration [MIGRATION_ID_LIN_BUILTIN_TO_MARKETPLACE] is disabled, skipping entirely
+I1202 17:17:12.066503     363 manager.go:95] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] is disabled, skipping entirely
+I1202 17:17:12.066529     363 manager.go:95] Migration [MIGRATION_ID_GDRIVE_BUILTIN_PLUGIN] is disabled, skipping entirely
+I1202 17:17:12.066537     363 manager.go:98] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] is enabled
+I1202 17:17:12.066635     363 manager.go:107] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1202 17:17:12.066647     363 manager.go:95] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] is disabled, skipping entirely
+I1202 17:17:12.066968     357 reconcile_summaries.go:94] [Summaries] reconcile checked 11 conversations, restored 0, cached 11, skipped 0, dropped 0, cancelled false in 0ms (resident: 0 -> 0)
+I1202 17:17:12.067585       1 server.go:2370] Backend project ID updated dynamically to: default-cli-project
+I1202 17:17:12.067627       1 manager.go:615] Initializing CLI store manager for workspace /tmp/fm-agy-orca-lab.Lny3kX/zsh-proof/orca-worktrees/fm-agy-orca-live-zsh-proof-6754
+I1202 17:17:12.068341       1 cli_setting_manager.go:98] CLI settings initialized: permissions=<nil>, toolPermission=request-review
+E1202 17:17:12.070519     254 server.go:3383] Failed to read conversations directory /tmp/fm-agy-orca-lab.Lny3kX/zsh-proof/agyhome/.gemini/antigravity/conversations: open /tmp/fm-agy-orca-lab.Lny3kX/zsh-proof/agyhome/.gemini/antigravity/conversations: no such file or directory
+I1202 17:17:12.070591     254 server.go:3248] ListConversations: cache miss for 11 conversations, loading 11 in parallel, deferring 0
+I1202 17:17:12.142434     254 server.go:3269] ListConversations returning 11 summaries
+I1202 17:17:12.312671       1 hooks_manager.go:54] loaded 1 named hooks from 1 hooks.json file(s)
+I1202 17:17:12.312718       1 manager.go:799] CLI store manager initialized successfully
+I1202 17:17:12.312747       1 common.go:352] CLI store manager created successfully
+I1202 17:17:12.312770       1 cli_setting_manager.go:228] ApplyProjectPermissionGrants: no grants for project "CLI Project", cleared project permissions
+I1202 17:17:12.312782       1 overrides.go:64] --dangerously-skip-permissions: auto-approving all tool permissions
+I1202 17:17:12.317954       1 detect.go:221] terminal version probe: set read deadline: file type does not support deadline
+I1202 17:17:12.320816       1 terminal_info_manager.go:427] Terminal detection: TERM="xterm-256color" termName="xterm-256color" altScreen=true ssh=false osc8=true osc52=true appleTerminalSSH=false
+I1202 17:17:12.320943       1 common.go:580] Starting CLI program
+CLI ready for user input
+I1202 17:17:12.323906     655 manager.go:1750] Reloading system slash commands and skills
+I1202 17:17:12.323944     655 manager.go:1706] Reloading system slash commands
+I1202 17:17:12.324009     655 manager.go:1715] Slash commands unchanged, skipping update
+I1202 17:17:12.323909     647 gemini_extensions.go:29] Detecting Gemini extensions in /tmp/fm-agy-orca-lab.Lny3kX/zsh-proof/agyhome/.gemini/extensions
+I1202 17:17:12.324262     647 gemini_extensions.go:50] No extensions found
+I1202 17:17:12.325072     654 hooks_manager.go:54] loaded 1 named hooks from 1 hooks.json file(s)
+I1202 17:17:12.323897       1 analytics.go:249] CLI startup completed (took 443.694ms, phases [main_entered=0ms ls_start=0ms ls_ready=173ms launch_cli=183ms backend_created=186ms project_resolved=187ms manager_created=432ms program_run=440ms tui_init_start=441ms tui_init_done=441ms])
+I1202 17:17:12.374314     770 manager.go:1195] Full redraw completed (RerenderAll) for conversation  (epoch 0, items 1) in 1ms
+W1202 17:17:25.244609     907 cache.go:269] Cache(userInfo): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+I1202 17:17:41.926838     169 mcp_manager.go:1017] MCP: 8 server(s) still connecting after 30s: agentmemory, bigquery-pyler, groot, mcp-atlassian, mongodb-mantis-dataset-viewer-dev, mongodb-mantis-dataset-viewer-prod, mongodb-nebula-dev, mongodb-nebula-prod
+W1202 17:17:52.502253     507 cache.go:269] Cache(userInfo): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+W1202 17:18:03.856702     977 cache.go:269] Cache(userInfo): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+W1202 17:18:11.887859     957 cache.go:269] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1202 17:18:11.887895     957 errorreport.go:282] error getting token source: You are not logged into Antigravity.
+E1202 17:18:11.887995      77 errorreport.go:282] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+I1202 17:18:11.925856     169 mcp_manager.go:1017] MCP: 3 server(s) still connecting after 1m0s: agentmemory, mongodb-nebula-dev, mongodb-nebula-prod
+I1202 17:18:14.092194     587 common.go:508] Terminal gone, shutting down
+I1202 17:18:14.097225       1 common.go:589] CLI program exited, shutting down
+I1202 17:18:14.097645       1 manager.go:1013] CLI store manager shutting down
+E1202 17:18:14.107128    1015 mcp_manager.go:1738] Failed to close MCP instance "infisical": signal: hangup
+E1202 17:18:14.127877     513 mcp_manager.go:1738] Failed to close MCP instance "dbhub": signal: hangup
+E1202 17:18:14.137223    1018 mcp_manager.go:1738] Failed to close MCP instance "playwright": signal: hangup
+E1202 17:18:14.137545    1019 mcp_manager.go:1738] Failed to close MCP instance "harbor": signal: hangup
+E1202 17:18:14.138151    1020 mcp_manager.go:1738] Failed to close MCP instance "minio": signal: hangup
+E1202 17:18:14.139164    1011 mcp_manager.go:1738] Failed to close MCP instance "argocd": signal: hangup
+E1202 17:18:14.302981    1017 mcp_manager.go:1738] Failed to close MCP instance "dv360": signal: terminated
+E1202 17:18:14.309537    1012 mcp_manager.go:1738] Failed to close MCP instance "groot": exit status 143
+E1202 17:18:14.310327    1013 mcp_manager.go:1738] Failed to close MCP instance "mcp-atlassian": exit status 143
+W1202 17:18:14.310545       1 logfile.go:87] cleanStaleLogs: failed to read dir /tmp/log: open /tmp/log: no such file or directory
+I1202 17:18:14.310585    1003 server.go:5043] Language server shutting down
+I1202 17:18:14.310608    1003 server.go:5093] Waiting for migrations to complete to prevent partial migration state...
+W1202 17:18:14.310703    1009 cache.go:269] Cache(userInfo): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.

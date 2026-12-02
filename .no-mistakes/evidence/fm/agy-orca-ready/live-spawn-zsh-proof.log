@@ -1,0 +1,18 @@
+### case=zsh-proof pane_shell=zsh spawn_exit=1 elapsed=68s
+--- fm-spawn.sh output
+warning: /tmp/fm-agy-orca-lab.Lny3kX/zsh-proof/fmhome/data/agy-orca-live-zsh-proof-6754/launch-brief.md records no ship branch; defaulting to legacy branch fm/agy-orca-live-zsh-proof-6754
+notice: agy-orca-live-zsh-proof-6754 ships mode=direct-PR while the standing posture for project is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+error: Orca could not provide a rendered terminal screen, and agy 1.5.22 launch evidence could not confirm brief processing in the trusted worktree in window term-1; inspect window term-1
+--- terminal-closed: yes
+--- agy process args:
+Your steering inbox is `<lab>/zsh-proof/fmhome/state/agy-orca-live-zsh-proof-6754.inbox`; this exact path belongs to your current task even when it is outside the worktree or under the supervising firstmate home, so read and acknowledge its messages and do not reject it as another home's state.
+9482 npm exec @agentmemory/mcp TERM=xterm-256color GIT_CONFIG_VALUE_0=/private<lab>/zsh-proof/fmhome/state/agy-orca-live-zsh-proof-6754.git-hooks USER=zzunny
+40306 grep -F <lab>/zsh-proof
+--- launch logs:
+/tmp/fm-agy-orca-live-zsh-proof-6754/agy-launch.kvcCu3
+I1202 17:18:14.097225       1 common.go:589] CLI program exited, shutting down
+--- orca read calls:
+   2 orca terminal read --terminal ... 1 --json
+  80 orca terminal read --terminal ... 120 --screen --json
+   1 orca terminal read --terminal ... 40 --json
+--- pane tail (what Orca returned as screen-unavailable):
